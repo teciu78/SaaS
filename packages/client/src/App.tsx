@@ -21,7 +21,7 @@ function App() {
             variant="destructive"
             className="hover:scale-105 transition-transform"
          >
-            Destructive
+            Destructive!
          </Button>
          <Button className="hover:bg-red-500 transition-colors">
             Test Red Hover
